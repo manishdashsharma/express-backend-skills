@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="Express Backend Skills for Claude Code" width="100%" />
+  <img src="https://raw.githubusercontent.com/manishdashsharma/express-backend-skills/assets/banner.jpg" alt="Express Backend Skills for Claude Code" width="100%" />
 </p>
 
 # Express Backend Skills for Claude Code
